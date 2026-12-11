@@ -1,0 +1,39 @@
+[
+  {
+    "job_id": "a6d363ce327963a5531d4d3e",
+    "source_job_id": "SYN-001",
+    "title": "Operations Analyst Intern (synthetic)",
+    "company": "Fictional Cedar Cooperative",
+    "source": "synthetic_example",
+    "source_type": "company",
+    "provider": "synthetic_example",
+    "location": {
+      "city": "Mexico City",
+      "state": null,
+      "country": "Mexico",
+      "raw_location": "Ciudad de México, México"
+    },
+    "employment_type": "internship",
+    "work_modality": "hybrid",
+    "date_posted": "2026-01-01",
+    "date_retrieved": "2026-01-02T00:00:00+00:00",
+    "salary": {
+      "minimum": null,
+      "maximum": null,
+      "currency": null,
+      "period": null
+    },
+    "description": "Synthetic vacancy for workflow practice.\nResponsibilities\n• Prepare weekly reports and validate spreadsheet data.\nRequirements\n• Spreadsheet experience. Python is desirable.",
+    "description_status": "full",
+    "job_url": "https://example.org/jobs/syn-001?requisitionId=SYN-001",
+    "application_url": null,
+    "matched_searches": [
+      "example_operations"
+    ],
+    "additional_sources": [],
+    "additional_locations": [],
+    "filter_uncertainties": {},
+    "job_url_status": "unverified",
+    "application_url_status": null
+  }
+]

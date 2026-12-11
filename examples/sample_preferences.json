@@ -1,0 +1,8 @@
+{
+  "data_status": "synthetic",
+  "hard_constraints": {"eligible_work_locations": ["Mexico"], "travel_max_percent": 20},
+  "preferences": {"locations": ["Mexico City", "Remote within Mexico"], "work_modalities": ["hybrid", "remote"],
+    "employment_types": ["full_time", "internship"], "interests": ["analytics", "operations", "finance"]},
+  "work_authorization": "unspecified",
+  "cv_language": "match vacancy"
+}

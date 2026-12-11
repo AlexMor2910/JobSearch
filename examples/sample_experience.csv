@@ -1,0 +1,13 @@
+experience_id,parent_experience_id,category,title,organization,start_date,end_date,description,skills,tools,achievements,metrics,evidence_url
+SYN-001,,professional_employment,Operations Assistant,Fictional Cedar Cooperative,2025-02,2025-08,Synthetic example of weekly reporting,reporting,Excel,Prepared weekly reports,,
+SYN-002,SYN-001,accomplishment,Reporting automation,Fictional Cedar Cooperative,2025-04,2025-07,Synthetic spreadsheet consolidation,data cleaning,Python,Consolidated 12 synthetic worksheets,12 worksheets,
+SYN-003,,academic_project,Transit survey analysis,Fictional Maple University,2024-09,2024-12,Synthetic capstone on trip patterns,statistics; data visualization,R,Delivered a team presentation,,https://example.org/synthetic-capstone
+SYN-004,,personal_project,Inventory data pipeline,Independent,2025-09,2025-11,Synthetic ETL demonstration,testing; SQL,Python; SQLite,Validated duplicate detection,,
+SYN-005,,research,Survey literature review,Fictional Maple University,2024-02,2024-05,Synthetic review of questionnaire methods,research synthesis,,Indexed sources,,
+SYN-006,,certification,Example Spreadsheet Certificate,Fictional Training Group,2024-07,2024-07,Synthetic certificate example,spreadsheets,Excel,,,
+SYN-007,,technical_skill,Version control,Independent,,,Synthetic evidence of Git practice,version control,Git,Maintained a project history,,
+SYN-008,,coursework,Applied Statistics,Fictional Maple University,2023-09,2023-12,Synthetic course record,inference,R,,,
+SYN-009,,volunteering,Event logistics,Fictional Community Center,2024-03,2024-06,Synthetic scheduling assistance,coordination,,Maintained a volunteer schedule,,
+SYN-010,,language,Spanish proficiency,Independent,,,Synthetic self-assessed language entry,Spanish,,,, 
+SYN-011,,publication,Example student methods note,Fictional Student Journal,2025-05,2025-05,Synthetic publication record,technical writing,,,,
+SYN-012,,award,Example Team Project Award,Fictional Maple University,2025-06,2025-06,Synthetic award for a group project,collaboration,,,,

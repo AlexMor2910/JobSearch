@@ -1,0 +1,49 @@
+{
+  "job_boards": {
+    "linkedin": false,
+    "indeed": false,
+    "glassdoor": false
+  },
+  "authorized_job_boards": {
+    "linkedin": false,
+    "indeed": false,
+    "glassdoor": false
+  },
+  "company_groups": {
+    "technology": true,
+    "banking": true
+  },
+  "fetch_board_descriptions": false,
+  "preserve_raw": false,
+  "output_dir": "data/processed",
+  "searches": [
+    {
+      "search_id": "software",
+      "search_term": "Software Engineer",
+      "results_per_source": 10,
+      "enabled_companies": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "search_id": "finance",
+      "search_term": "Finance",
+      "results_per_source": 10,
+      "enabled_companies": [
+        "openai",
+        "anthropic"
+      ]
+    },
+    {
+      "search_id": "mexico",
+      "search_term": "Analyst",
+      "country": "Mexico",
+      "results_per_source": 10,
+      "enabled_companies": [
+        "openai",
+        "anthropic"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "job_boards": {
+    "linkedin": false,
+    "indeed": false,
+    "glassdoor": false
+  },
+  "authorized_job_boards": {
+    "linkedin": false,
+    "indeed": false,
+    "glassdoor": false
+  },
+  "company_groups": {
+    "technology": true,
+    "banking": true
+  },
+  "fetch_board_descriptions": false,
+  "preserve_raw": false,
+  "output_dir": "data/phase2",
+  "searches": [
+    {
+      "search_id": "mexico_opportunities",
+      "country": "Mexico",
+      "results_per_source": 4,
+      "enabled_companies": [
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    },
+    {
+      "search_id": "international_internships",
+      "employment_type": "internship",
+      "results_per_source": 3,
+      "enabled_companies": [
+        "nvidia",
+        "intel"
+      ]
+    }
+  ]
+}

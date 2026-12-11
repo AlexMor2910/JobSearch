@@ -1,0 +1,255 @@
+{
+  "companies": {
+    "openai": {
+      "name": "OpenAI",
+      "group": "technology",
+      "industry": "artificial intelligence",
+      "career_url": "https://openai.com/careers/search/",
+      "provider": "ashby",
+      "provider_config": {
+        "board": "openai"
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [],
+      "documentation_url": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+      "description_availability": "full where present",
+      "notes": "Public posting feed, linked Ashby applications."
+    },
+    "anthropic": {
+      "name": "Anthropic",
+      "group": "technology",
+      "industry": "artificial intelligence",
+      "career_url": "https://www.anthropic.com/careers/jobs",
+      "provider": "greenhouse",
+      "provider_config": {
+        "board": "anthropic"
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [],
+      "documentation_url": "https://docs.greenhouse.io/job-board.html",
+      "description_availability": "full where present",
+      "notes": "Public Job Board GET with content=true. Treat absolute_url as a posting link."
+    },
+    "google": {
+      "name": "Google",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://www.google.com/about/careers/applications/jobs/results/",
+      "provider": "company_portal",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "restricted",
+      "geographical_preferences": [],
+      "documentation_url": "https://cloud.google.com/talent-solution/job-search/docs/reference/rest",
+      "description_availability": "portal detail",
+      "notes": "Google robots.txt restricts paginated candidate results. Cloud Talent Solution searches customer-managed data. No approved bulk feed verified."
+    },
+    "nvidia": {
+      "name": "NVIDIA",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://jobs.nvidia.com/",
+      "provider": "workday_sitemap",
+      "provider_config": {
+        "host": "nvidia.wd5.myworkdayjobs.com",
+        "board": "NVIDIAExternalCareerSite",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [],
+      "documentation_url": "https://www.nvidia.com/en-us/about-nvidia/careers/",
+      "description_availability": "structured job detail where published",
+      "notes": "Official search uses Eightfold. The parallel Workday board advertises an XML sitemap and structured vacancy pages. Bounded, unauthenticated public sitemap coverage."
+    },
+    "intel": {
+      "name": "Intel",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://www.intel.com/content/www/us/en/jobs/jobs-at-intel.html",
+      "provider": "workday_sitemap",
+      "provider_config": {
+        "host": "intel.wd1.myworkdayjobs.com",
+        "board": "External",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [],
+      "documentation_url": "https://www.intel.com/content/www/us/en/support/articles/000089205/programs/jobs-at-intel.html",
+      "description_availability": "structured job detail where published",
+      "notes": "Workday external site advertises an XML sitemap. Mexico postings have been observed on the portal. Bounded, unauthenticated public sitemap coverage."
+    },
+    "microsoft": {
+      "name": "Microsoft",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://careers.microsoft.com/v2/global/en/home.html",
+      "provider": "eightfold",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "unsupported",
+      "geographical_preferences": [],
+      "documentation_url": "https://careers.microsoft.com/v2/global/en/transparency.html",
+      "description_availability": "portal detail",
+      "notes": "Candidate portal identifies Eightfold. No documented anonymous employer feed established."
+    },
+    "ibm": {
+      "name": "IBM",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://www.ibm.com/mx-es/careers/search",
+      "provider": "avature_indicated",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "unsupported",
+      "geographical_preferences": [],
+      "documentation_url": "https://careers.ibm.com/robots.txt",
+      "description_availability": "portal detail",
+      "notes": "IBM careers robots.txt references Avature infrastructure and advertises an index. The en_US child sitemap returned HTTP 202 without XML. Approved programmatic access remains unverified."
+    },
+    "amazon": {
+      "name": "Amazon",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://www.amazon.jobs/es/search?country%5B%5D=MEX",
+      "provider": "company_portal",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "unsupported",
+      "geographical_preferences": [],
+      "documentation_url": null,
+      "description_availability": "portal detail",
+      "notes": "First-party Mexico search verified. No documented public posting API established."
+    },
+    "oracle": {
+      "name": "Oracle",
+      "group": "technology",
+      "industry": "technology",
+      "career_url": "https://careers.oracle.com/en/sites/jobsearch",
+      "provider": "oracle_recruiting",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "restricted",
+      "geographical_preferences": [],
+      "documentation_url": "https://docs.oracle.com/en/cloud/saas/human-resources/farws/Recruiting__Recruiting_Job_Requisitions.html",
+      "description_availability": "portal detail",
+      "notes": "Oracle Fusion Recruiting HCM resources need tenant privileges. Oracle website terms require written permission for automated access."
+    },
+    "bbva": {
+      "name": "BBVA",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://www.bbva.mx/bolsa-de-trabajo.html",
+      "provider": "workday_sitemap",
+      "provider_config": {
+        "host": "bbva.wd3.myworkdayjobs.com",
+        "board": "BBVA",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://bbva.wd3.myworkdayjobs.com/es/BBVA",
+      "description_availability": "structured job detail where published",
+      "notes": "The Mexico careers homepage links to Workday. The Workday sitemap contains Mexico and international vacancies. Bounded, unauthenticated public sitemap coverage."
+    },
+    "santander": {
+      "name": "Santander",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://santander.wd3.myworkdayjobs.com/es/SantanderCareers",
+      "provider": "workday_sitemap",
+      "provider_config": {
+        "host": "santander.wd3.myworkdayjobs.com",
+        "board": "SantanderCareers",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://community.workday.com/sites/default/files/file-hosting/restapi/index.html",
+      "description_availability": "structured job detail where published",
+      "notes": "Santander identifies this Workday tenant in its recruiting notice. The sitemap includes Mexico and international listings. Bounded, unauthenticated public sitemap coverage."
+    },
+    "banorte": {
+      "name": "Banorte",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://empleos.banorte.com/",
+      "provider": "successfactors_sitemap",
+      "provider_config": {
+        "host": "empleos.banorte.com",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://investors.banorte.com/es/sustainability/sustainability-strategy/social",
+      "description_availability": "public job detail or publisher RSS",
+      "notes": "Banorte confirms SuccessFactors recruiting. Public Career Site Builder sitemap and vacancy pages."
+    },
+    "hsbc": {
+      "name": "HSBC",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://www.about.hsbc.com.mx/careers",
+      "provider": "successfactors_sitemap",
+      "provider_config": {
+        "host": "apply.careers.hsbc.com",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated_partial",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://apply.careers.hsbc.com/job?locale=es_MX",
+      "description_availability": "public job detail or publisher RSS",
+      "notes": "Mexico-facing SAP Career Site Builder site. Separate corporate careers portal may have different coverage. Some sitemap links lead to filled vacancies even with HTTP 200."
+    },
+    "banamex": {
+      "name": "Banamex",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://www.banamex.com/conocenos/bolsa-de-trabajo",
+      "provider": "citi_portal",
+      "provider_config": {},
+      "enabled": false,
+      "integration_status": "pending investigation",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://jobs.citi.com/robots.txt",
+      "description_availability": "unknown",
+      "notes": "Banamex links to jobs.citi.com. Current ATS and coverage for Banamex after separation require confirmation. Citi robots.txt excludes its search-jobs paths."
+    },
+    "scotiabank": {
+      "name": "Scotiabank",
+      "group": "banking",
+      "industry": "banking",
+      "career_url": "https://jobs.scotiabank.com/go/Empleos-en-Operaciones/2297317/",
+      "provider": "successfactors_sitemap",
+      "provider_config": {
+        "host": "jobs.scotiabank.com",
+        "detail_limit": 6
+      },
+      "enabled": true,
+      "integration_status": "live_validated",
+      "geographical_preferences": [
+        "Mexico"
+      ],
+      "documentation_url": "https://help.sap.com/docs/successfactors-recruiting/setting-up-and-maintaining-sap-successfactors-recruiting/career-sites-for-sap-successfactors-recruiting",
+      "description_availability": "public job detail or publisher RSS",
+      "notes": "SAP-style recruiting site publishes structured RSS at sitemap.xml. Includes Mexico listings."
+    }
+  }
+}

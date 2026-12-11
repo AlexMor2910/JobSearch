@@ -1,0 +1,33 @@
+% Synthetic layout reference. Replace placeholders with verified candidate facts.
+\documentclass[10pt,letterpaper]{article}
+\IfFileExists{lmodern.sty}{\usepackage[T1]{fontenc}\usepackage{lmodern}}{}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.8in]{geometry}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Candidate Name}\\
+  City, Country \enspace \textbar{} \enspace candidate@example.org
+\end{center}
+
+\section*{Education}
+\textbf{Example University}, City \hfill 2022--2026\\
+Degree or program
+
+\section*{Experience}
+\textbf{Example Organization}, City \hfill 2025--2026\\
+Role title
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \item Describe a relevant action, scope, and verifiable outcome.
+  \item Include a measured result where the evidence supports it.
+\end{itemize}
+
+\section*{Skills}
+List relevant skills and languages supported by the candidate's record.
+\end{document}

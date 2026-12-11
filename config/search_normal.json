@@ -1,0 +1,119 @@
+{
+  "mode": "normal",
+  "retrieval": {
+    "max_discovered_urls": 5000,
+    "max_detail_pages": 12,
+    "max_requests": 14,
+    "prioritize_urls": true
+  },
+  "companies": {
+    "openai": true,
+    "anthropic": true,
+    "nvidia": true,
+    "intel": true,
+    "bbva": true,
+    "santander": true,
+    "banorte": true,
+    "hsbc": true,
+    "scotiabank": true
+  },
+  "company_groups": {
+    "technology": true,
+    "banking": true
+  },
+  "job_boards": {
+    "linkedin": false,
+    "indeed": false,
+    "glassdoor": false
+  },
+  "output_dir": "data/phase3",
+  "searches": [
+    {
+      "search_id": "mexico_roles",
+      "country": "Mexico",
+      "results_per_source": 8,
+      "enabled_companies": [
+        "openai",
+        "anthropic",
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    },
+    {
+      "search_id": "international_internships",
+      "employment_type": "internship",
+      "results_per_source": 8,
+      "enabled_companies": [
+        "openai",
+        "anthropic",
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    },
+    {
+      "search_id": "financial_analysis",
+      "search_term": "Financial Analyst",
+      "results_per_source": 8,
+      "enabled_companies": [
+        "openai",
+        "anthropic",
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    },
+    {
+      "search_id": "atencion_clientes",
+      "search_term": "atención",
+      "country": "Mexico",
+      "include_keywords": [
+        "cliente"
+      ],
+      "results_per_source": 8,
+      "enabled_companies": [
+        "openai",
+        "anthropic",
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    },
+    {
+      "search_id": "nursing_example",
+      "enabled": false,
+      "search_term": "Registered Nurse",
+      "employment_type": "full_time",
+      "work_modality": "on_site",
+      "results_per_source": 8,
+      "enabled_companies": [
+        "openai",
+        "anthropic",
+        "nvidia",
+        "intel",
+        "bbva",
+        "santander",
+        "banorte",
+        "hsbc",
+        "scotiabank"
+      ]
+    }
+  ]
+}
